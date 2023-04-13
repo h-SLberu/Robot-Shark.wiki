@@ -1,1 +1,1 @@
-![](file:///Users/a_/Documents/Fritzing/Robot%20Shark_bb.jpg)
+Schéma de branchement du Robot Shark
