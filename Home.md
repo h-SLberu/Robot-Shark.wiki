@@ -1,1 +1,3 @@
-Welcome to the Robot-Shark wiki!
+Bienvenue sur le Wiki Robot-Shark!
+
+Ce wiki contient divers ressources utiles sur l'électronique du Robot-Shark!
