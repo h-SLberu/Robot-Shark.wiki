@@ -5,11 +5,11 @@
 
 ### Branchement du bluetooth
 <br></br>
-<img src="https://user-images.githubusercontent.com/114363143/232098847-5b225c0e-6c9b-4457-b554-26238de6db0f.png" width=60% height=60%>
+<img src="https://user-images.githubusercontent.com/114363143/232098847-5b225c0e-6c9b-4457-b554-26238de6db0f.png" width=70% height=70%>
 
 ### Branchement du servomoteur et actuateur
 <br></br>
-<img src="https://user-images.githubusercontent.com/114363143/232098880-d2b75ed9-79a2-478a-a753-ae3a3e1603fe.png" width=60% height=60%>
+<img src="https://user-images.githubusercontent.com/114363143/232098880-d2b75ed9-79a2-478a-a753-ae3a3e1603fe.png" width=70% height=70%>
 
 ### Branchement des moteurs
 <br></br>
